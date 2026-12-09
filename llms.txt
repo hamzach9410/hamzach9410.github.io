@@ -1,0 +1,31 @@
+# Ali Hamza
+
+> AI Engineer at Synavos Consulting and Co-Founder & Lead AI Architect at Xpanzio Technologies (Lahore, Pakistan).
+
+## Identity & Canonical Links
+- Official Entity Home: https://hamzach9410.github.io/
+- Company Team Profile: https://xpanzio.com/team/ali-hamza
+- LinkedIn: https://www.linkedin.com/in/alihamza-aiengineer
+- GitHub: https://github.com/hamzach9410
+- X (Twitter): https://x.com/hamzach_06
+- Instagram: https://www.instagram.com/hamzach_06
+- Email: ihamzaali06@gmail.com
+
+## Roles
+- AI Engineer, Synavos Consulting (Sep 2025 – Present, Lahore, Pakistan)
+- Co-Founder & Lead AI Architect, Xpanzio Technologies (https://xpanzio.com)
+- Former Full-Stack Developer, Dev Enchanters Pvt Ltd (Feb 2025 – Sep 2025, Lahore, Pakistan)
+
+## Education & Certifications
+- AI / ML / DL Specialization Short Program, University of Engineering & Technology (UET), Lahore (2025 – 2026)
+- BS in Computer Science, University of Agriculture, Faisalabad (UAF) (2021 – 2025), CGPA 3.43 / 4.00
+- Huawei HCIA-AI Professional Certification
+- Microsoft Certified: Azure AI Fundamentals (AI-900)
+- Meta Front-End Developer Professional Certificate
+- Google Cybersecurity Professional Certificate
+
+## Core Engineering Focus
+- Retrieval-Augmented Generation (RAG), LangChain, CrewAI, OpenAI APIs, LoRA fine-tuning
+- Computer Vision: PyTorch, TensorFlow, YOLOv8, OpenCV, DeepSort, InsightFace, CUDA
+- Backend & Web: FastAPI, Flask, Node.js, Express.js, React.js, Next.js, MySQL, MongoDB, PostgreSQL
+
